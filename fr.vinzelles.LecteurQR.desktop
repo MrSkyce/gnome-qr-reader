@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Lecteur QR
+Comment=Lire un QR code avec la webcam
+Exec=@BIN@
+Icon=camera-web
+Terminal=false
+Categories=Utility;GTK;
